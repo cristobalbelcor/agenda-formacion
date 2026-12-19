@@ -4,37 +4,70 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Agenda de Formación</title>
-<meta name="description" content="Agenda de Formación organiza los horarios de clases de un centro de formación: ambientes, fichas, competencias e instructores. Manual de usuario y app para instructores.">
+<meta name="description" content="Agenda de Formación organiza los horarios de un centro de formación sin cruces de ambiente, instructor ni ficha. Los instructores ven sus clases en el celular.">
 <link rel="icon" href="logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
-<header class="barra"><div class="envoltura">
+<header class="barra"><div class="ancho">
   <a class="marca" href="./"><img src="logo.svg" alt="">Agenda de Formación</a>
-  <nav><a class="boton borde chico" href="manual/">Manual de usuario</a></nav>
+  <nav><a class="ocultar" href="#app">App para instructores</a><a href="manual/">Manual</a></nav>
 </div></header>
 
-<main>
-<section class="heroe"><div class="envoltura">
-  <div>
-    <span class="etiqueta">Horarios de clases sin cruces</span>
-    <h1>Toda la programación de tu centro de formación en un solo lugar</h1>
-    <p>La coordinación programa ambientes, fichas, competencias e instructores sin choques de horario. Cada instructor ve sus clases en el celular y recibe un aviso cuando alguna cambia.</p>
+<section class="band heroe"><div class="ancho">
+  <div class="texto">
+    <h1>Los horarios de tu centro de formación, sin cruces</h1>
+    <p>La coordinación programa ambientes, fichas, competencias e instructores en un solo lugar. Cada instructor ve sus clases en el celular y se entera al instante cuando algo cambia.</p>
     <div class="acciones">
-      <a class="boton lleno" href="manual/">Ver el manual de usuario</a>
-      <a class="boton borde" href="documentos/manual-usuario-agenda-v1.1.pdf" download>Descargar PDF</a>
+      <a class="boton lima" href="manual/">Ver el manual</a>
+      <a class="boton linea" href="#app">Conocer la app</a>
     </div>
   </div>
-  <div class="telefono"><img src="app-mi-horario.png" alt="App Agenda de Formación: pantalla «Mi horario» con la próxima clase y las clases del día" width="1080" height="1920"></div>
+  <div class="escena">
+    <img class="manual-img" src="img/portada.webp" width="1600" height="900" alt="Portada del manual de usuario de Agenda de Formación, con el calendario de horarios">
+    <div class="cel"><img src="img/1-mi-horario.webp" width="540" height="960" alt="App: pantalla Mi horario con la próxima clase"></div>
+  </div>
 </div></section>
 
-<section class="envoltura tarjetas">
-  <article class="tarjeta"><h2>Para la coordinación</h2><p>Crea horarios por periodo y franja, con validación de cruces de ambiente, instructor y ficha.</p></article>
-  <article class="tarjeta"><h2>Para instructores</h2><p>App Android: entra con Google o con un código al correo, mira tu próxima clase y las de las próximas semanas.</p></article>
-  <article class="tarjeta"><h2>Avisos al instante</h2><p>Si la coordinación cambia, cancela o asigna una clase, el instructor lo sabe en su celular.</p></article>
-</section>
-</main>
+<section class="band"><div class="ancho">
+  <h2 class="titulo">Programar un trimestre toma minutos, no días</h2>
+  <p class="intro">Un formulario crea todas las clases de un periodo y la plataforma revisa cada una antes de guardarla.</p>
+  <div class="pasos">
+    <a class="paso" href="manual/#p16" style="text-decoration:none"><img src="manual/paginas/16.webp" width="1100" height="619" loading="lazy" alt="Página del manual: crear un horario"><h3>Crea un horario</h3><p>Elige periodo, días, ambiente, instructor, ficha y franja: salen todas las sesiones de una vez.</p></a>
+    <a class="paso" href="manual/#p18" style="text-decoration:none"><img src="manual/paginas/18.webp" width="1100" height="619" loading="lazy" alt="Página del manual: cruces y validaciones"><h3>Sin cruces</h3><p>Antes de guardar se valida que el ambiente, el instructor y la ficha estén libres.</p></a>
+    <a class="paso" href="manual/#p14" style="text-decoration:none"><img src="manual/paginas/14.webp" width="1100" height="619" loading="lazy" alt="Página del manual: calendario"><h3>Todo a la vista</h3><p>Calendario por ambiente, instructor o ficha, y carga masiva desde una hoja de cálculo.</p></a>
+  </div>
+</div></section>
 
-<footer class="pie"><div class="envoltura">Agenda de Formación · Herramienta de programación académica para centros de formación.</div></footer>
+<section class="band app" id="app"><div class="ancho">
+  <div>
+    <h2 class="titulo">Cada instructor lleva su horario en el bolsillo</h2>
+    <p class="intro">App Android para los instructores registrados por la coordinación.</p>
+    <ul class="lista">
+      <li><span class="ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span><div><b>Entra sin contraseña</b><span>Con su cuenta de Google o con un código que llega a su correo.</span></div></li>
+      <li><span class="ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><b>Su próxima clase primero</b><span>Hora, ambiente, piso, ficha y resultado de aprendizaje; luego las semanas siguientes.</span></div></li>
+      <li><span class="ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10 21a2 2 0 0 0 4 0"/></svg></span><div><b>Avisos al instante</b><span>Si le cambian, cancelan o asignan una clase, lo sabe en el celular.</span></div></li>
+    </ul>
+  </div>
+  <div class="cels">
+    <img src="img/2-acceso.webp" width="540" height="960" loading="lazy" alt="App: entrar con Google o con un código">
+    <img src="img/1-mi-horario.webp" width="540" height="960" loading="lazy" alt="App: Mi horario">
+    <img src="img/3-semana.webp" width="540" height="960" loading="lazy" alt="App: clases de los próximos días">
+  </div>
+</div></section>
+
+<section class="band cierre"><div class="ancho">
+  <div>
+    <h2 class="titulo">Todo explicado paso a paso</h2>
+    <p>Manual de usuario v1.1 · 39 páginas · diciembre 2026</p>
+  </div>
+  <div class="acciones">
+    <a class="boton lima" href="manual/">Leer el manual</a>
+    <a class="boton linea" href="documentos/manual-usuario-agenda-v1.1.pdf" download>Descargar PDF</a>
+  </div>
+</div></section>
+
+<footer class="pie"><div class="ancho">Agenda de Formación · Programación académica para centros de formación</div></footer>
 </body>
 </html>
