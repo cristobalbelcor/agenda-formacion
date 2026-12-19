@@ -1,0 +1,51 @@
+:root{--verde:#238276;--verde-osc:#14564e;--tinta:#16201e;--gris:#5b6764;--fondo:#f4f6f5;--borde:#dfe5e3;--radio:18px}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--tinta);background:var(--fondo);line-height:1.55}
+a{color:var(--verde-osc)}
+.envoltura{max-width:1080px;margin:0 auto;padding:0 20px}
+.barra{background:#fff;border-bottom:1px solid var(--borde);position:sticky;top:0;z-index:5}
+.barra .envoltura{display:flex;align-items:center;gap:12px;min-height:60px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--tinta);font-weight:700}
+.marca img{width:34px;height:34px;border-radius:9px}
+.barra nav{margin-left:auto;display:flex;gap:6px}
+.boton{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:12px;font-weight:600;text-decoration:none;border:1px solid transparent;font-size:15px}
+.boton.lleno{background:var(--verde);color:#fff}
+.boton.lleno:hover{background:var(--verde-osc)}
+.boton.borde{border-color:var(--borde);background:#fff;color:var(--tinta)}
+.boton.chico{padding:8px 12px;font-size:14px}
+.heroe{padding:56px 0 40px}
+.heroe .envoltura{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.etiqueta{display:inline-block;font-size:13px;font-weight:600;color:var(--verde-osc);background:#e3f1ee;padding:4px 10px;border-radius:99px}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.1;margin:14px 0}
+.heroe p{font-size:18px;color:var(--gris);max-width:34em}
+.acciones{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.telefono{justify-self:center;width:min(300px,80vw);border-radius:30px;border:8px solid #1c2422;overflow:hidden;box-shadow:0 20px 50px rgba(20,40,36,.18);background:#fff}
+.telefono img{display:block;width:100%}
+.tarjetas{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:8px 0 56px}
+.tarjeta{background:#fff;border:1px solid var(--borde);border-radius:var(--radio);padding:22px}
+.tarjeta h2{font-size:18px;margin:0 0 6px}
+.tarjeta p{margin:0;color:var(--gris)}
+.pie{border-top:1px solid var(--borde);padding:22px 0;color:var(--gris);font-size:14px}
+/* Manual */
+.manual{display:grid;grid-template-columns:250px 1fr;gap:28px;padding-top:24px;padding-bottom:60px}
+.indice{position:sticky;top:76px;align-self:start}
+.indice h1{font-size:22px;margin:0 0 4px}
+.indice .meta{color:var(--gris);font-size:14px;margin:0 0 16px}
+.indice h2{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--gris);margin:18px 0 6px}
+.indice a{display:flex;justify-content:space-between;gap:8px;padding:7px 10px;border-radius:10px;text-decoration:none;color:var(--tinta);font-size:15px}
+.indice a:hover{background:#e3f1ee}
+.indice a span{color:var(--gris);font-variant-numeric:tabular-nums}
+.paginas{display:flex;flex-direction:column;gap:18px}
+.pagina{margin:0;background:#fff;border:1px solid var(--borde);border-radius:14px;overflow:hidden;scroll-margin-top:76px}
+.pagina img{display:block;width:100%;height:auto;aspect-ratio:1100/619}
+.pagina figcaption{font-size:13px;color:var(--gris);padding:6px 12px;border-top:1px solid var(--borde)}
+.saltar{display:none}
+@media (max-width:820px){
+ .heroe .envoltura{grid-template-columns:1fr}
+ .tarjetas{grid-template-columns:1fr}
+ .manual{grid-template-columns:1fr;gap:14px;padding-top:14px;padding-left:12px;padding-right:12px}
+ .indice{position:static}
+ .indice nav{display:none}
+ .saltar{display:block;width:100%;padding:11px;border-radius:12px;border:1px solid var(--borde);background:#fff;font-size:16px}
+ .barra .ocultable{display:none}
+}
